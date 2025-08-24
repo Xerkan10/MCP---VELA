@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "vela": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "cwd": ".",
+      "env": {
+        "WEATHER_API_KEY": "your_weather_api_key_here",
+        "WEATHER_BASE_URL": "https://api.openweathermap.org/data/2.5/weather",
+        "MONGODB_URI": "mongodb://localhost:27017",
+        "MONGODB_DB_NAME": "vela",
+        "OPENAI_API_KEY": "your_openai_api_key_here"
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "mcp-vela-server",
+  "version": "1.0.0",
+  "description": "MCP server with weather, fuel prices, and WiFi password tools",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "tsx src/test.ts",
+    "client": "tsx src/client.ts",
+    "client:test": "tsx src/client.ts --test",
+    "client:interactive": "tsx src/client.ts --interactive",
+    "ai": "tsx src/ai-client.ts",
+    "ai:test": "tsx src/ai-client.ts --test",
+    "ai:interactive": "tsx src/ai-client.ts --interactive",
+    "setup-db": "tsx scripts/setup-db.js",
+    "check-env": "tsx scripts/check-env.js",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.4",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "mongodb": "^6.3.0",
+    "openai": "^5.15.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.6.0",
+    "typescript": "^5.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
